@@ -1,0 +1,84 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<!-- Created with Fritzing (http://www.fritzing.org/) -->
+<svg xmlns="http://www.w3.org/2000/svg" height="1.29387in" xmlns:svg="http://www.w3.org/2000/svg" version="1.2" baseProfile="tiny" width="1.12984in" y="0in"  viewBox="0 0 81.3484 93.1586" x="0in">
+ <g partID="95880">
+  <g  id="board">
+   <rect height="92.5826" width="80.7724" y="0.288"  id="boardoutline" fill="none" fill-opacity="0.5" stroke-width="0.5" x="0.288" stroke="black"/>
+  </g>
+ </g>
+ <g partID="95921">
+  <g transform="translate(42.4208,3.37425)">
+   <g  id="copper1">
+    <g  id="copper0">
+     <rect height="4.464" width="4.464" y="12.168"  fill="none" stroke-width="1.44" x="6.408" stroke="black"/>
+     <circle r="2.232"  cx="8.64" cy="14.4" id="connector0pad" fill="none" stroke-width="1.44" stroke="black"/>
+     <circle r="2.232"  cx="15.84" cy="14.4" id="connector1pad" fill="none" stroke-width="1.44" stroke="black"/>
+     <circle r="2.232"  cx="23.04" cy="14.4" id="connector2pad" fill="none" stroke-width="1.44" stroke="black"/>
+    </g>
+   </g>
+  </g>
+ </g>
+ <g partID="95931">
+  <g transform="translate(69.2356,46.7489)">
+   <g transform="matrix(-1,-7.28584e-17,7.28584e-17,-1,0,0)">
+    <g  id="copper1">
+     <circle connectorname="1" r="1.66606"  cx="10.9746" id="connector0pad" cy="7.3746" fill="none" stroke-width="1.34787" stroke="black"/>
+     <path d="m8.6346,5.0346,4.67999,0,0,4.67999,-4.67999,0,0,-4.67999zM9.98247,7.3746a0.992124,0.992124,0,1,0,1.98425,0,0.992124,0.992124,0,1,0,-1.98425,0z"  fill="black" stroke-width="0" stroke="none"/>
+     <circle connectorname="2" r="1.66606"  cx="3.77461" id="connector1pad" cy="7.3746" fill="none" stroke-width="1.34787" stroke="black"/>
+     <g  id="copper0">
+      <circle connectorname="1" r="1.66606"  cx="10.9746" id="connector0pad" cy="7.3746" fill="none" stroke-width="1.34787" stroke="black"/>
+      <path d="m8.6346,5.0346,4.67999,0,0,4.67999,-4.67999,0,0,-4.67999zM9.98247,7.3746a0.992124,0.992124,0,1,0,1.98425,0,0.992124,0.992124,0,1,0,-1.98425,0z"  fill="black" stroke-width="0" stroke="none"/>
+      <circle connectorname="2" r="1.66606"  cx="3.77461" id="connector1pad" cy="7.3746" fill="none" stroke-width="1.34787" stroke="black"/>
+     </g>
+    </g>
+   </g>
+  </g>
+ </g>
+ <g partID="95941">
+  <g transform="translate(69.2356,68.349)">
+   <g transform="matrix(-1,0,0,-1,0,0)">
+    <g  id="copper1">
+     <circle connectorname="1" r="1.66606"  cx="10.9746" id="connector0pad" cy="7.3746" fill="none" stroke-width="1.34787" stroke="black"/>
+     <path d="m8.6346,5.0346,4.67999,0,0,4.67999,-4.67999,0,0,-4.67999zM9.98247,7.3746a0.992124,0.992124,0,1,0,1.98425,0,0.992124,0.992124,0,1,0,-1.98425,0z"  fill="black" stroke-width="0" stroke="none"/>
+     <circle connectorname="2" r="1.66606"  cx="3.77461" id="connector1pad" cy="7.3746" fill="none" stroke-width="1.34787" stroke="black"/>
+     <g  id="copper0">
+      <circle connectorname="1" r="1.66606"  cx="10.9746" id="connector0pad" cy="7.3746" fill="none" stroke-width="1.34787" stroke="black"/>
+      <path d="m8.6346,5.0346,4.67999,0,0,4.67999,-4.67999,0,0,-4.67999zM9.98247,7.3746a0.992124,0.992124,0,1,0,1.98425,0,0.992124,0.992124,0,1,0,-1.98425,0z"  fill="black" stroke-width="0" stroke="none"/>
+      <circle connectorname="2" r="1.66606"  cx="3.77461" id="connector1pad" cy="7.3746" fill="none" stroke-width="1.34787" stroke="black"/>
+     </g>
+    </g>
+   </g>
+  </g>
+ </g>
+ <g partID="95961">
+  <g transform="translate(12.3608,79.4782)">
+   <g  id="copper1">
+    <!-- <rect width="55" x="10" y="15.5" fill="none" height="55" stroke="rgb(255, 191, 0)" stroke-width="20" />  -->
+    <circle r="1.98"  cx="2.7" cy="3.096" id="connector0pin" fill="none" stroke-width="1.44" stroke="black"/>
+    <circle r="1.98"  cx="31.5" cy="3.096" id="connector1pin" fill="none" stroke-width="1.44" stroke="black"/>
+   </g>
+  </g>
+ </g>
+ <g partID="95971">
+  <g transform="translate(0.6608,8.77425)">
+   <g id="copper1">
+    <g id="copper0">
+     <rect height="4.32" width="4.32" y="6.84" id="square" fill="none" stroke-width="1.44" x="12.24" stroke="black"/>
+     <circle r="2.16" cx="14.4" cy="9" id="connector0pin" fill="none" stroke-width="1.44" stroke="black"/>
+     <circle r="2.16" cx="14.4" cy="23.4" id="connector1pin" fill="none" stroke-width="1.44" stroke="black"/>
+    </g>
+   </g>
+  </g>
+ </g>
+ <g partID="95981">
+  <g transform="translate(68.8944,73.787)">
+   <g transform="matrix(1.38778e-17,1,-1,1.38778e-17,0,0)">
+    <g  id="copper1">
+     <circle r="1.7008"  cx="8.7872" id="connector1pad" cy="10.6336" fill="none" stroke-width="1.13384" stroke="black"/>
+     <rect height="3.4016" width="3.4016" y="8.9328"  fill="none" stroke-width="1.13384" x="7.0864" stroke="black"/>
+     <circle r="1.7008"  cx="8.7872" id="connector0pad" cy="3.5464" fill="none" stroke-width="1.13384" stroke="black"/>
+    </g>
+   </g>
+  </g>
+ </g>
+</svg>

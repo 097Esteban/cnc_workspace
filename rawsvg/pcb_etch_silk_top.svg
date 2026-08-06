@@ -1,0 +1,213 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<!-- Created with Fritzing (http://www.fritzing.org/) -->
+<svg xmlns="http://www.w3.org/2000/svg" height="1.29387in" xmlns:svg="http://www.w3.org/2000/svg" version="1.2" baseProfile="tiny" width="1.12984in" y="0in"  viewBox="0 0 81.3484 93.1586" x="0in">
+ <g partID="95882">
+  <g id="silkscreen">
+   <rect height="92.5826" width="80.7724" y="0.288" fill="none" stroke-width="0.576" x="0.288" stroke="black"/>
+  </g>
+ </g>
+ <g partID="95880">
+  <g id="board">
+   <rect height="92.5826" width="80.7724" y="0.288" id="boardoutline" fill="none" fill-opacity="0.5" stroke-width="0.5" x="0.288" stroke="black"/>
+  </g>
+ </g>
+ <g partID="95922">
+  <g transform="translate(42.4208,3.37425)">
+   <g id="silkscreen">
+    <line x2="30.24" x1="1.44" y2="5.76" stroke-width="0.72" y1="5.76" stroke="black"/>
+    <line x2="30.24" x1="30.24" y2="18.72" stroke-width="0.72" y1="5.76" stroke="black"/>
+    <line x2="1.44" x1="30.24" y2="18.72" stroke-width="0.72" y1="18.72" stroke="black"/>
+    <line x2="1.44" x1="1.44" y2="5.76" stroke-width="0.72" y1="18.72" stroke="black"/>
+    <line x2="30.24" x1="1.44" y2="5.76" stroke-width="0.72" y1="5.76" stroke="black"/>
+    <line x2="30.24" x1="30.24" y2="10.08" stroke-width="0.72" y1="5.76" stroke="black"/>
+    <line x2="1.44" x1="30.24" y2="10.08" stroke-width="0.72" y1="10.08" stroke="black"/>
+    <line x2="1.44" x1="1.44" y2="5.76" stroke-width="0.72" y1="10.08" stroke="black"/>
+    <line x2="10.8" x1="10.8" y2="10.08" stroke-width="0.36" y1="5.76" stroke="black"/>
+    <line x2="20.88" x1="20.88" y2="10.08" stroke-width="0.36" y1="5.76" stroke="black"/>
+   </g>
+  </g>
+ </g>
+ <g partID="95882">
+  <g id="silkscreen">
+   <rect height="92.5826" width="80.7724" y="0.288" fill="none" stroke-width="0.576" x="0.288" stroke="black"/>
+  </g>
+ </g>
+ <g partID="95932">
+  <g transform="translate(69.2356,46.7489)">
+   <g transform="matrix(-1,-7.28584e-17,7.28584e-17,-1,0,0)">
+    <g id="silkscreen">
+     <line class="other" x2="2.33461" stroke-linecap="round" x1="5.2146" y2="3.41461" stroke-width="0.575999" y1="3.41461" stroke="black"/>
+     <circle class="other" r="7.0866" cx="7.3746" cy="7.3746" fill="none" stroke-width="0.575999" stroke="black"/>
+    </g>
+   </g>
+  </g>
+ </g>
+ <g partID="95942">
+  <g transform="translate(69.2356,68.349)">
+   <g transform="matrix(-1,0,0,-1,0,0)">
+    <g id="silkscreen">
+     <line class="other" x2="2.33461" stroke-linecap="round" x1="5.2146" y2="3.41461" stroke-width="0.575999" y1="3.41461" stroke="black"/>
+     <circle class="other" r="7.0866" cx="7.3746" cy="7.3746" fill="none" stroke-width="0.575999" stroke="black"/>
+    </g>
+   </g>
+  </g>
+ </g>
+ <g partID="95962">
+  <g transform="translate(12.3608,79.4782)">
+   <g id="silkscreen">
+    <line x2="10.584" x1="5.4" y2="3.096" stroke-width="0.72" y1="3.096" stroke="black"/>
+    <line x2="28.8" x1="24.984" y2="3.096" stroke-width="0.72" y1="3.096" stroke="black"/>
+    <line x2="24.984" x1="10.584" y2="0.72" stroke-width="0.72" y1="0.72" stroke="black"/>
+    <line x2="24.984" x1="24.984" y2="5.472" stroke-width="0.72" y1="0.72" stroke="black"/>
+    <line x2="10.584" x1="24.984" y2="5.472" stroke-width="0.72" y1="5.472" stroke="black"/>
+    <line x2="10.584" x1="10.584" y2="0.72" stroke-width="0.72" y1="5.472" stroke="black"/>
+   </g>
+  </g>
+ </g>
+ <g partID="95972">
+  <g transform="translate(0.6608,8.77425)">
+   <g id="silkscreen">
+    <line x2="1.44" id="vertical-left" x1="1.44" y2="30.96" stroke-width="0.72" y1="1.44" stroke="black"/>
+    <line x2="33.12" id="bottom" x1="1.44" y2="30.96" stroke-width="0.72" y1="30.96" stroke="black"/>
+    <line x2="33.12" id="vertical-right" x1="33.12" y2="1.44" stroke-width="0.72" y1="30.96" stroke="black"/>
+    <line x2="1.44" id="top" x1="33.12" y2="1.44" stroke-width="0.72" y1="1.44" stroke="black"/>
+    <line x2="27.36" id="mid-vertical" x1="27.36" y2="1.44" stroke-width="0.36" y1="30.96" stroke="black"/>
+   </g>
+  </g>
+ </g>
+ <g partID="95982">
+  <g transform="translate(68.8944,73.787)">
+   <g transform="matrix(1.38778e-17,1,-1,1.38778e-17,0,0)">
+    <g id="silkscreen">
+     <path stroke-linejoin="round" d="M6.0272,11.6048c-0.196,-0.1136,-0.388,-0.24,-0.5736,-0.3808c-2.4368,-1.84,-2.92,-5.3088,-1.0792,-7.7456C4.688,3.064,5.0576,2.696,5.4728,2.384" stroke-linecap="round" id="path2820_2_" fill="none" stroke-width="0.36864" stroke="black"/>
+     <path stroke-linejoin="round" d="M12.12,2.3992c2.436,1.8392,2.9192,5.308,1.08,7.7456c-0.4424,0.5856,-0.9792,1.0584,-1.5728,1.4136" stroke-linecap="round" id="path2820_1_" fill="none" stroke-width="0.36864" stroke="black"/>
+     <path d="M6.3872,2.3864L5.4696,2.3864" stroke-linecap="round" id="path3707_2_" fill="none" stroke-width="0.36864" stroke="black"/>
+     <path d="M12.1048,2.3864l-0.9168,0" stroke-linecap="round" id="path3707_1_" fill="none" stroke-width="0.36864" stroke="black"/>
+    </g>
+   </g>
+  </g>
+ </g>
+ <g partID="95930" id="partLabel">
+  <g transform="translate(74.8352,46.7486)">
+   <g transform="matrix(-3.19189e-16,1,-1,-3.19189e-16,0,0)">
+    <g font-style="normal" font-family="'OCRA'" font-size="5" id="silkscreenLabel" fill="#000000" fill-opacity="1" font-weight="normal" stroke="none">
+     <text y="3.75" x="0">C3</text>
+    </g>
+   </g>
+  </g>
+ </g>
+ <g partID="95960" id="partLabel">
+  <g transform="translate(26.8176,73.8782)">
+   <g font-style="normal" font-family="'OCRA'" font-size="5" id="silkscreenLabel" fill="#000000" fill-opacity="1" font-weight="normal" stroke="none">
+    <text y="3.75" x="0">R2</text>
+   </g>
+  </g>
+ </g>
+ <g partID="95940" id="partLabel">
+  <g transform="translate(75.6744,58.9374)">
+   <g transform="matrix(0,1,-1,0,0,0)">
+    <g font-style="normal" font-family="'OCRA'" font-size="5" id="silkscreenLabel" fill="#000000" fill-opacity="1" font-weight="normal" stroke="none">
+     <text y="3.75" x="0">C4</text>
+    </g>
+   </g>
+  </g>
+ </g>
+ <g partID="95920" id="partLabel">
+  <g transform="translate(64.1128,25.2406)">
+   <g font-style="normal" font-family="'OCRA'" font-size="5" id="silkscreenLabel" fill="#000000" fill-opacity="1" font-weight="normal" stroke="none">
+    <text y="3.75" x="0">U2</text>
+   </g>
+  </g>
+ </g>
+ <g partID="95980" id="partLabel">
+  <g transform="translate(74.8784,75.6126)">
+   <g transform="matrix(1.38778e-17,1,-1,1.38778e-17,0,0)">
+    <g font-style="normal" font-family="'OCRA'" font-size="5" id="silkscreenLabel" fill="#000000" fill-opacity="1" font-weight="normal" stroke="none">
+     <text y="3.75" x="0">LED2</text>
+    </g>
+   </g>
+  </g>
+ </g>
+ <g partID="95970" id="partLabel">
+  <g transform="translate(12.364,2.79009)">
+   <g font-style="normal" font-family="'OCRA'" font-size="5" id="silkscreenLabel" fill="#000000" fill-opacity="1" font-weight="normal" stroke="none">
+    <text y="3.75" x="0">J2</text>
+   </g>
+  </g>
+ </g>
+ <g partID="95921">
+  <g transform="translate(42.4208,3.37425)">
+   <g id="copper1">
+    <g id="copper0">
+     <rect height="4.464" width="4.464" y="12.168" fill="white" stroke-width="2.16" x="6.408" stroke="white"/>
+     <circle r="2.232" cx="8.64" cy="14.4" id="connector0pad" fill="white" stroke-width="2.16" stroke="white"/>
+     <circle r="2.232" cx="15.84" cy="14.4" id="connector1pad" fill="white" stroke-width="2.16" stroke="white"/>
+     <circle r="2.232" cx="23.04" cy="14.4" id="connector2pad" fill="white" stroke-width="2.16" stroke="white"/>
+    </g>
+   </g>
+  </g>
+ </g>
+ <g partID="95931">
+  <g transform="translate(69.2356,46.7489)">
+   <g transform="matrix(-1,-7.28584e-17,7.28584e-17,-1,0,0)">
+    <g id="copper1">
+     <circle connectorname="1" r="1.66606" cx="10.9746" id="connector0pad" cy="7.3746" fill="white" stroke-width="2.06787" stroke="white"/>
+     <path d="m8.6346,5.0346,4.67999,0,0,4.67999,-4.67999,0,0,-4.67999zM9.98247,7.3746a0.992124,0.992124,0,1,0,1.98425,0,0.992124,0.992124,0,1,0,-1.98425,0z" fill="white" stroke-width="0.72" stroke="white"/>
+     <circle connectorname="2" r="1.66606" cx="3.77461" id="connector1pad" cy="7.3746" fill="white" stroke-width="2.06787" stroke="white"/>
+     <g id="copper0">
+      <circle connectorname="1" r="1.66606" cx="10.9746" id="connector0pad" cy="7.3746" fill="white" stroke-width="2.06787" stroke="white"/>
+      <path d="m8.6346,5.0346,4.67999,0,0,4.67999,-4.67999,0,0,-4.67999zM9.98247,7.3746a0.992124,0.992124,0,1,0,1.98425,0,0.992124,0.992124,0,1,0,-1.98425,0z" fill="white" stroke-width="0.72" stroke="white"/>
+      <circle connectorname="2" r="1.66606" cx="3.77461" id="connector1pad" cy="7.3746" fill="white" stroke-width="2.06787" stroke="white"/>
+     </g>
+    </g>
+   </g>
+  </g>
+ </g>
+ <g partID="95941">
+  <g transform="translate(69.2356,68.349)">
+   <g transform="matrix(-1,0,0,-1,0,0)">
+    <g id="copper1">
+     <circle connectorname="1" r="1.66606" cx="10.9746" id="connector0pad" cy="7.3746" fill="white" stroke-width="2.06787" stroke="white"/>
+     <path d="m8.6346,5.0346,4.67999,0,0,4.67999,-4.67999,0,0,-4.67999zM9.98247,7.3746a0.992124,0.992124,0,1,0,1.98425,0,0.992124,0.992124,0,1,0,-1.98425,0z" fill="white" stroke-width="0.72" stroke="white"/>
+     <circle connectorname="2" r="1.66606" cx="3.77461" id="connector1pad" cy="7.3746" fill="white" stroke-width="2.06787" stroke="white"/>
+     <g id="copper0">
+      <circle connectorname="1" r="1.66606" cx="10.9746" id="connector0pad" cy="7.3746" fill="white" stroke-width="2.06787" stroke="white"/>
+      <path d="m8.6346,5.0346,4.67999,0,0,4.67999,-4.67999,0,0,-4.67999zM9.98247,7.3746a0.992124,0.992124,0,1,0,1.98425,0,0.992124,0.992124,0,1,0,-1.98425,0z" fill="white" stroke-width="0.72" stroke="white"/>
+      <circle connectorname="2" r="1.66606" cx="3.77461" id="connector1pad" cy="7.3746" fill="white" stroke-width="2.06787" stroke="white"/>
+     </g>
+    </g>
+   </g>
+  </g>
+ </g>
+ <g partID="95961">
+  <g transform="translate(12.3608,79.4782)">
+   <g id="copper1">
+    <!-- <rect width="55" x="10" y="15.5" fill="none" height="55" stroke="rgb(255, 191, 0)" stroke-width="20" />  -->
+    <circle r="1.98" cx="2.7" cy="3.096" id="connector0pin" fill="white" stroke-width="2.16" stroke="white"/>
+    <circle r="1.98" cx="31.5" cy="3.096" id="connector1pin" fill="white" stroke-width="2.16" stroke="white"/>
+   </g>
+  </g>
+ </g>
+ <g partID="95971">
+  <g transform="translate(0.6608,8.77425)">
+   <g id="copper1">
+    <g id="copper0">
+     <rect height="4.32" width="4.32" y="6.84" id="square" fill="white" stroke-width="2.16" x="12.24" stroke="white"/>
+     <circle r="2.16" cx="14.4" cy="9" id="connector0pin" fill="white" stroke-width="2.16" stroke="white"/>
+     <circle r="2.16" cx="14.4" cy="23.4" id="connector1pin" fill="white" stroke-width="2.16" stroke="white"/>
+    </g>
+   </g>
+  </g>
+ </g>
+ <g partID="95981">
+  <g transform="translate(68.8944,73.787)">
+   <g transform="matrix(1.38778e-17,1,-1,1.38778e-17,0,0)">
+    <g id="copper1">
+     <circle r="1.7008" cx="8.7872" id="connector1pad" cy="10.6336" fill="white" stroke-width="1.85384" stroke="white"/>
+     <rect height="3.4016" width="3.4016" y="8.9328" fill="white" stroke-width="1.85384" x="7.0864" stroke="white"/>
+     <circle r="1.7008" cx="8.7872" id="connector0pad" cy="3.5464" fill="white" stroke-width="1.85384" stroke="white"/>
+    </g>
+   </g>
+  </g>
+ </g>
+</svg>

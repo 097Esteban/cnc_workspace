@@ -1,0 +1,18 @@
+{
+    "conversor de svg a pbm": {
+        "dpi": 1200,
+        "input_dir": "svg",
+        "output_dir": "rawpbm"
+    },
+    "conversor de pbm a gcode": {
+        "safe_z": 5.0,
+        "etch_z": -0.1,
+        "plunge_feed": 150,
+        "cut_feed": 400,
+        "spindle_speed": 10000,
+        "dpi": 1200,
+        "threshold_val": 127,
+        "input_dir": "rawpbm",
+        "output_dir": "gcode"
+    }
+}
